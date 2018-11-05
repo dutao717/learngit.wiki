@@ -1,7 +1,6 @@
 
 
 
-
 # API文档
 ---
 感谢您使用量化交易平台，以下内容主要介绍量化交易平台的API使用方法。
@@ -11,7 +10,47 @@
 # 目录
 ---
 
-@[toc]
+- [API文档](#api文档)
+- [目录](#--)
+- [入门操作手册](#------)
+  * [基础知识](#----)
+  * [第一个策略](#-----)
+  * [通过 `history` 获得历史数据](#----history--------)
+    + [实用策略：双均线策略](#----------)
+- [用户要实现的函数](#--------)
+  * [initialize](#initialize)
+  * [handle_data](#handle-data)
+- [回测引擎介绍](#------)
+  * [回测环境](#----)
+  * [数据](#--)
+  * [运行频率](#----)
+  * [订单处理(回测)](#--------)
+  * [拆分合并和分红](#-------)
+- [API介绍](#api--)
+  * [注意事项](#----)
+  * [策略设置函数](#------)
+    + [set_benchmark - 设置基准](#set-benchmark-------)
+  * [获取数据函数](#------)
+    + [Data_API.get_price - 获取历史数据](#data-apiget-price---------)
+    + [history - 回测中获取历史数据](#history------------)
+    + [current - 回测中获取当前数据](#current------------)
+    + [get_index_stocks - 获得指数成分股](#get-index-stocks----------)
+    + [get_index_weights - 获得指数成分股](#get-index-weights----------)
+  * [下单函数](#----)
+    + [order - 按股数下单](#order--------)
+    + [order_target - 目标股数下单](#order-target---------)
+    + [order_value - 按价值下单](#order-value--------)
+    + [order_target_value - 目标价值下单](#order-target-value---------)
+    + [order_percent - 按仓位下单](#order-percent--------)
+    + [order_target_percent - 目标仓位下单](#order-target-percent---------)
+  * [其他函数](#----)
+    + [symbol - 获得指定代码的股票对象](#symbol--------------)
+    + [symbols - 获得指定代码的股票对象列表](#symbols----------------)
+- [Python库](#python-)
+  * [标准库](#---)
+  * [第三方库](#----)
+
+
 
 # 入门操作手册
 ---
